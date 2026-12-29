@@ -1,0 +1,1 @@
+Place your portfolio images inside this folder.
